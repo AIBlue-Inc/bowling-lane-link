@@ -1,0 +1,7 @@
+[
+  {"number": 101, "sequence": 1, "lane": 1, "frame": 1, "roll": 1, "pins": 7},
+  {"number": 101, "sequence": 1, "lane": 1, "frame": 1, "roll": 1, "pins": 7},
+  {"number": 101, "sequence": 1, "lane": 1, "frame": 1, "roll": 1, "pins": 8},
+  {"number": 103, "sequence": 3, "lane": 2, "frame": 1, "roll": 1, "pins": 9},
+  {"number": 102, "sequence": 2, "lane": 1, "frame": 1, "roll": 2, "pins": 3}
+]

@@ -1,0 +1,11 @@
+{
+  "lanes": {
+    "1": {"front": "전방 A", "rear": "후방 A"},
+    "2": {"front": "전방 B", "rear": "후방 B"}
+  },
+  "windows": {
+    "front": {"before_seconds": 2, "after_seconds": 3},
+    "rear": {"before_seconds": 4, "after_seconds": 2}
+  },
+  "retry": {"first_seconds": 1, "max_seconds": 60}
+}

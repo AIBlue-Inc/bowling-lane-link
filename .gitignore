@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.mp4
+edge/config.json
+.DS_Store
